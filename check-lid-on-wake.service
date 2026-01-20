@@ -1,0 +1,10 @@
+[Unit]
+Description=Check lid state on wake and re-suspend if closed
+After=sleep.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/check-lid-on-wake.sh
+
+[Install]
+WantedBy=sleep.target

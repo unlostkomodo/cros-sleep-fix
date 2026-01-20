@@ -1,0 +1,9 @@
+[Unit]
+Description=Check lid state on boot and shut down if closed
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/check-lid-on-boot.sh
+
+[Install]
+WantedBy=multi-user.target
